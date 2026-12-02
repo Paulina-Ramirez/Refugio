@@ -7,7 +7,7 @@ require_once 'config/database.php';
 
 try {
     // Traemos la solicitud, los datos del usuario y los datos de la mascota
-    $query = "SELECT s.id_solicitud, s.fecha_solicitud, s.motivo, s.estado,
+    $query = "SELECT s.id_solicitud, s.fecha_solicitud, s.motivo, s.estado, s.id_mascota,
                      u.nombre as nombre_usuario, u.email, 
                      m.nombre as nombre_mascota, m.especie
               FROM solicitudes_adopcion s
